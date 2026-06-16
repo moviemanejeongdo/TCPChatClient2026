@@ -1,4 +1,4 @@
-﻿using System.Text;
+using System.Text;
 
 namespace TCPChatClient;
 
@@ -11,7 +11,7 @@ class Program
         Console.OutputEncoding = Encoding.UTF8;
         
         // 서버 IP, Port
-        const string SERVER_IP = "192.168.0.149";
+        const string SERVER_IP = "127.0.0.1";
         const int SERVER_PORT = 7777;
         
         Console.Clear();
